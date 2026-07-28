@@ -121,8 +121,8 @@ function loadStorageData() {
             data.motion;
 
         // Storage Status
-        document.getElementById("storageStatus").innerHTML =
-            data.status;
+       document.getElementById("storageStatus").innerHTML = data.status;
+        document.getElementById("systemStatus").innerHTML = data.status;
 
         // Alert
         document.getElementById("alertMessage").innerHTML =
